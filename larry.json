@@ -1,0 +1,30 @@
+{
+    "response": [
+        {
+            "maintainer": "",
+            "oem": "",
+            "device": "",
+            "filename": "crDroidAndroid-17.0-20261211-larry-v13.2.zip",
+            "download": "https://sourceforge.net/projects/crdroid/files/larry/13.x/crDroidAndroid-17.0-20261211-larry-v13.2.zip/download",
+            "timestamp": 1796997042,
+            "md5": "4cd67a289a22f784c38d0c8c40a374f3",
+            "sha256": "73b37513c6673c4fa228c01290185759fafc6da0e2383ffc6fd7d1e261b65ac3",
+            "size": 1723348312,
+            "version": "13.2",
+            "os_patch_level": "2026-12-01",
+            "os_sdk_level": 37,
+            "buildtype": "",
+            "forum": "",
+            "gapps": "",
+            "firmware": "",
+            "modem": "",
+            "bootloader": "",
+            "recovery": "",
+            "paypal": "",
+            "telegram": "",
+            "dt": "",
+            "common-dt": "",
+            "kernel": ""
+        }
+    ]
+}
