@@ -1,2 +1,2 @@
 # android_ota
-hosting larry.json for crdroid OTA
+hosting json files for android ROM OTA
