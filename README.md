@@ -1,2 +1,2 @@
-# crdroid_ota
+# android_ota
 hosting larry.json for crdroid OTA
