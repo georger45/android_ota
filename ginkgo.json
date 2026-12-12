@@ -1,0 +1,30 @@
+{
+    "response": [
+        {
+            "maintainer": "",
+            "oem": "",
+            "device": "",
+            "filename": "crDroidAndroid-17.0-20261212-ginkgo-v13.0.zip",
+            "download": "https://sourceforge.net/projects/crdroid/files/ginkgo/13.x/crDroidAndroid-17.0-20261212-ginkgo-v13.0.zip/download",
+            "timestamp": 1797097832,
+            "md5": "77368417b7a5e0dbe56bee679d6297b2",
+            "sha256": "4325b83590373dfb3d9a80077e9e52885b99122fbf1fba87257a525db2d0a898",
+            "size": 1473890737,
+            "version": "13.0",
+            "os_patch_level": "2026-10-01",
+            "os_sdk_level": 37,
+            "buildtype": "",
+            "forum": "",
+            "gapps": "",
+            "firmware": "",
+            "modem": "",
+            "bootloader": "",
+            "recovery": "",
+            "paypal": "",
+            "telegram": "",
+            "dt": "",
+            "common-dt": "",
+            "kernel": ""
+        }
+    ]
+}
